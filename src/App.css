@@ -1,0 +1,100 @@
+/* ===============================
+   Root Layout (Keep As Is)
+================================= */
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+
+/* ===============================
+   IMPORTANT: Prevent White Flash
+================================= */
+
+/* Default app background — matches dark theme #0F172A to prevent white flash */
+html,
+body {
+  background: #0f172a;
+}
+
+
+/* ===============================
+   🔥 Scanner Transparency Mode
+================================= */
+
+/* Makes WebView transparent so native camera is visible */
+body.barcode-scanner-active {
+  background: transparent !important;
+  --background: transparent !important;
+}
+
+/* Hide main UI while scanning */
+body.barcode-scanner-active .main-ui-container {
+  display: none !important;
+}
+
+
+/* ===============================
+   Scanner Animation
+================================= */
+
+@keyframes scan-line {
+  0% {
+    top: 0%;
+    opacity: 1;
+  }
+  50% {
+    top: 100%;
+    opacity: 0.7;
+  }
+  100% {
+    top: 0%;
+    opacity: 1;
+  }
+}
+
+.scanner-line {
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: hsl(var(--primary));
+  box-shadow: 0 0 15px hsl(var(--primary));
+  animation: scan-line 2.5s ease-in-out infinite;
+}

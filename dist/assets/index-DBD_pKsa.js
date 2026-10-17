@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-Cr_9wvDZ.js","assets/vendor-capacitor-BHfElliT.js","assets/vendor-firebase-Wwt2IDsI.js"])))=>i.map(i=>d[i]);
+import{_ as e}from"./vendor-firebase-Wwt2IDsI.js";import{r as o}from"./vendor-capacitor-BHfElliT.js";const _=o("Browser",{web:()=>e(()=>import("./web-Cr_9wvDZ.js"),__vite__mapDeps([0,1,2])).then(r=>new r.BrowserWeb)});export{_ as B};

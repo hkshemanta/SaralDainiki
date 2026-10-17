@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no"
+    />
+    <meta name="theme-color" content="#16454a" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <title>Saral Dainiki</title>
+    <meta
+      name="description"
+      content="Saral Dainiki — One App for Everyday Life. Premium utility tools for security, networking, calendar, and finance."
+    />
+    <meta name="author" content="Heman Phuyal" />
+
+    <meta property="og:title" content="Saral Dainiki" />
+    <meta
+      property="og:description"
+      content="One App for Everyday Life — premium utility tools."
+    />
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@SaralDainiki" />
+
+    <!-- Material Symbols Rounded -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,300..600,0..1,-50..0&display=block"
+    />
+
+    <style>
+      /* Keep ligature names hidden until the actual icon font loads. */
+      .material-symbols-rounded,
+      .material-symbols-outlined,
+      .material-icons {
+        font-family: "Material Symbols Rounded", "Material Icons";
+        font-weight: normal;
+        font-style: normal;
+        font-size: 24px;
+        line-height: 1;
+        letter-spacing: normal;
+        text-transform: none;
+        display: inline-block;
+        white-space: nowrap;
+        word-wrap: normal;
+        direction: ltr;
+        -webkit-font-feature-settings: "liga";
+        -webkit-font-smoothing: antialiased;
+        visibility: hidden;
+        color: transparent !important;
+      }
+
+      .fonts-loaded .material-symbols-rounded,
+      .fonts-loaded .material-symbols-outlined,
+      .fonts-loaded .material-icons {
+        visibility: visible;
+        color: inherit !important;
+      }
+    </style>
+
+    <script>
+      (function () {
+        var root = document.documentElement;
+
+        if (!document.fonts || typeof document.fonts.load !== "function") {
+          console.error(
+            "Font Loading API unavailable; Material Symbols remain hidden."
+          );
+          return;
+        }
+
+        document.fonts
+          .load('24px "Material Symbols Rounded"', "auto_awesome")
+          .then(function (faces) {
+            var loaded =
+              faces.length > 0 &&
+              document.fonts.check(
+                '24px "Material Symbols Rounded"',
+                "auto_awesome"
+              );
+
+            if (loaded) {
+              root.classList.add("fonts-loaded");
+            } else {
+              console.error(
+                "Material Symbols font did not load. Check network access."
+              );
+            }
+          })
+          .catch(function (error) {
+            console.error(
+              "Failed to load Material Symbols font:",
+              error
+            );
+          });
+      })();
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+import{j as t}from"./vendor-ui-2gQppGmn.js";import{u as r}from"./index-CVjQIbQo.js";function m(){const{t:e}=r();return t.jsxs("footer",{className:"py-8 text-center",children:[t.jsx("p",{className:"text-sm text-muted-foreground",children:e("footer.copyright")}),t.jsx("p",{className:"text-xs text-muted-foreground mt-1",children:e("footer.rights")})]})}export{m as S};

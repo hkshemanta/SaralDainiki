@@ -1,0 +1,1805 @@
+{
+  "province": {
+    "en": "Karnali",
+    "np": "कर्णाली"
+  },
+  "totalConstituencies": 12,
+  "districts": [
+    {
+      "name": {
+        "en": "Salyan",
+        "np": "सल्यान"
+      },
+      "constituencies": [
+        {
+          "name": {
+            "en": "Salyan 1",
+            "np": "सल्यान १"
+          },
+          "electorate": 157701,
+          "status": "Completed",
+          "isCounting": false,
+          "candidates": [
+            {
+              "name": {
+                "en": "Ramesh Kumar Malla",
+                "np": "रमेश कुमार मल्ल"
+              },
+              "party": {
+                "en": "Nepali Communist Party",
+                "np": "नेपाल कम्युनिस्ट पार्टी"
+              },
+              "votes": 23189,
+              "isWinner": true
+            },
+            {
+              "name": {
+                "en": "Lalit Kumar Chanda",
+                "np": "ललित कुमार चन्द"
+              },
+              "party": {
+                "en": "Rastriya Swatantra Party",
+                "np": "राष्ट्रिय स्वतन्त्र पार्टी"
+              },
+              "votes": 20904,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Kesh Bahadur Bista",
+                "np": "केश बहादुर विष्ट"
+              },
+              "party": {
+                "en": "Nepali Congress",
+                "np": "नेपाली कांग्रेस"
+              },
+              "votes": 17558,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Gulav Jung Shah",
+                "np": "गुलाव जंग शाह"
+              },
+              "party": {
+                "en": "CPN (UML)",
+                "np": "नेकपा (एमाले)"
+              },
+              "votes": 15373,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Chandra Bahadur Khadka",
+                "np": "चन्द्र बहादुर खड्का"
+              },
+              "party": {
+                "en": "Nepal Communist Party (Maoist)",
+                "np": "नेकपा (माओवादी केन्द्र)"
+              },
+              "votes": 943,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Anisha Nepali",
+                "np": "अनिशा नेपाली"
+              },
+              "party": {
+                "en": "Rastriya Prajatantra Party",
+                "np": "राष्ट्रिय प्रजातन्त्र पार्टी"
+              },
+              "votes": 902,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Dilli Bahadur Gharti",
+                "np": "डिल्ली बहादुर घर्ती"
+              },
+              "party": {
+                "en": "National Republic Nepal",
+                "np": "नेशनल रिपब्लिक नेपाल"
+              },
+              "votes": 222,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Dhan Bahadur Budhamagar",
+                "np": "धन बहादुर बुढामगर"
+              },
+              "party": {
+                "en": "Shram Sanskriti Party",
+                "np": "श्रम संस्कृति पार्टी"
+              },
+              "votes": 150,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Kamala Dangi",
+                "np": "कमला डाँगी"
+              },
+              "party": {
+                "en": "Rastriya Janamorcha",
+                "np": "राष्ट्रिय जनमोर्चा"
+              },
+              "votes": 120,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Dhruva Raj Oli",
+                "np": "ध्रुव राज वली"
+              },
+              "party": {
+                "en": "Independent",
+                "np": "स्वतन्त्र"
+              },
+              "votes": 119,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Kalidas B.K.",
+                "np": "कालिदास वि.क."
+              },
+              "party": {
+                "en": "Sainyukta Nagarik Party",
+                "np": "संयुक्त नागरिक पार्टी"
+              },
+              "votes": 99,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Lal Bahadur Thapa Chhetri",
+                "np": "लाल बहादुर थापा क्षेत्री"
+              },
+              "party": {
+                "en": "Nepal Majdoor Kisan Party",
+                "np": "नेपाल मजदुर किसान पार्टी"
+              },
+              "votes": 66,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Bala Singh Gharti",
+                "np": "बाला सिंह घर्ती"
+              },
+              "party": {
+                "en": "Mongol National Organization",
+                "np": "मङ्गोल राष्ट्रिय संस्था"
+              },
+              "votes": 52,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Juddha Bahadur Singh",
+                "np": "जुद्ध बहादुर सिंह"
+              },
+              "party": {
+                "en": "Independent",
+                "np": "स्वतन्त्र"
+              },
+              "votes": 12,
+              "isWinner": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Dolpa",
+        "np": "डोल्पा"
+      },
+      "constituencies": [
+        {
+          "name": {
+            "en": "Dolpa 1",
+            "np": "डोल्पा १"
+          },
+          "electorate": 22774,
+          "status": "Completed",
+          "isCounting": false,
+          "candidates": [
+            {
+              "name": {
+                "en": "Dhan Bahadur Budha",
+                "np": "धन बहादुर बुढा"
+              },
+              "party": {
+                "en": "Nepali Communist Party",
+                "np": "नेपाल कम्युनिस्ट पार्टी"
+              },
+              "votes": 6802,
+              "isWinner": true
+            },
+            {
+              "name": {
+                "en": "Lank Bahadur Rokaya",
+                "np": "लंक बहादुर रोकाया"
+              },
+              "party": {
+                "en": "CPN (UML)",
+                "np": "नेकपा (एमाले)"
+              },
+              "votes": 5396,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Karna Bahadur Budha",
+                "np": "कर्ण बहादुर बुढा"
+              },
+              "party": {
+                "en": "Nepali Congress",
+                "np": "नेपाली कांग्रेस"
+              },
+              "votes": 2947,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Dev Singh Aidi",
+                "np": "देव सिहं ऐडी"
+              },
+              "party": {
+                "en": "Rastriya Swatantra Party",
+                "np": "राष्ट्रिय स्वतन्त्र पार्टी"
+              },
+              "votes": 181,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Hari Prasad Dangi",
+                "np": "हरि प्रसाद डाँगी"
+              },
+              "party": {
+                "en": "Rastriya Prajatantra Party",
+                "np": "राष्ट्रिय प्रजातन्त्र पार्टी"
+              },
+              "votes": 92,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Omendra Bahadur K.C.",
+                "np": "ओमेन्द्र बहादुर के.सी."
+              },
+              "party": {
+                "en": "Independent",
+                "np": "स्वतन्त्र"
+              },
+              "votes": 54,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Bikash Budha",
+                "np": "विकाश बुढा"
+              },
+              "party": {
+                "en": "Pragatishil Loktantrik Party",
+                "np": "प्रगतिशील लोकतान्त्रिक पार्टी"
+              },
+              "votes": 21,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Dil Bahadur Bista",
+                "np": "दिल बहादुर बिस्ट"
+              },
+              "party": {
+                "en": "Ujaylo Nepal Party",
+                "np": "उज्यालो नेपाल पार्टी"
+              },
+              "votes": 11,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Junu Bhandari",
+                "np": "जुनु भण्डारी"
+              },
+              "party": {
+                "en": "Miteri Party Nepal",
+                "np": "मितेरी पार्टी नेपाल"
+              },
+              "votes": 2,
+              "isWinner": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Mugu",
+        "np": "मुगु"
+      },
+      "constituencies": [
+        {
+          "name": {
+            "en": "Mugu 1",
+            "np": "मुगु १"
+          },
+          "electorate": 35485,
+          "status": "Completed",
+          "isCounting": false,
+          "candidates": [
+            {
+              "name": {
+                "en": "Khadga Shahi",
+                "np": "खड्ग शाही"
+              },
+              "party": {
+                "en": "Nepali Congress",
+                "np": "नेपाली कांग्रेस"
+              },
+              "votes": 7914,
+              "isWinner": true
+            },
+            {
+              "name": {
+                "en": "Purna Bahadur Rokaya",
+                "np": "पूर्ण बहादुर रोकाया"
+              },
+              "party": {
+                "en": "CPN (UML)",
+                "np": "नेकपा (एमाले)"
+              },
+              "votes": 6718,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Chandra Bahadur Shahi",
+                "np": "चन्द्र बहादुर शाही"
+              },
+              "party": {
+                "en": "Nepali Communist Party",
+                "np": "नेपाल कम्युनिस्ट पार्टी"
+              },
+              "votes": 5558,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Bhuwan Tamata",
+                "np": "भुवन टमटा"
+              },
+              "party": {
+                "en": "Rastriya Swatantra Party",
+                "np": "राष्ट्रिय स्वतन्त्र पार्टी"
+              },
+              "votes": 530,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Rangbir Pariyar",
+                "np": "रंगविर परियार"
+              },
+              "party": {
+                "en": "Nepal Communist Party (Maoist)",
+                "np": "नेकपा (माओवादी केन्द्र)"
+              },
+              "votes": 280,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Aiten Kumar Malla",
+                "np": "ऐटन कुमार मल्‍ल"
+              },
+              "party": {
+                "en": "Pragatishil Loktantrik Party",
+                "np": "प्रगतिशील लोकतान्त्रिक पार्टी"
+              },
+              "votes": 203,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Bal Bahadur Malla",
+                "np": "बल बहादुर मल्ल"
+              },
+              "party": {
+                "en": "Rastriya Prajatantra Party",
+                "np": "राष्ट्रिय प्रजातन्त्र पार्टी"
+              },
+              "votes": 22,
+              "isWinner": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Jumla",
+        "np": "जुम्ला"
+      },
+      "constituencies": [
+        {
+          "name": {
+            "en": "Jumla 1",
+            "np": "जुम्ला १"
+          },
+          "electorate": 68368,
+          "status": "Completed",
+          "isCounting": false,
+          "candidates": [
+            {
+              "name": {
+                "en": "Gyan Bahadur Shahi",
+                "np": "ज्ञान बहादुर शाही"
+              },
+              "party": {
+                "en": "Rastriya Prajatantra Party",
+                "np": "राष्ट्रिय प्रजातन्त्र पार्टी"
+              },
+              "votes": 14816,
+              "isWinner": true
+            },
+            {
+              "name": {
+                "en": "Naresh Bhandari",
+                "np": "नरेश भण्‍डारी"
+              },
+              "party": {
+                "en": "Nepali Communist Party",
+                "np": "नेपाल कम्युनिस्ट पार्टी"
+              },
+              "votes": 11635,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Dip Bahadur Shahi",
+                "np": "विर्ख बहादुर शाही"
+              },
+              "party": {
+                "en": "Nepali Congress",
+                "np": "नेकपा (माओवादी केन्द्र)"
+              },
+              "votes": 7143,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Shanti Lal Mahat",
+                "np": "शान्ति लाल महत"
+              },
+              "party": {
+                "en": "CPN (UML)",
+                "np": "नेकपा (एमाले)"
+              },
+              "votes": 4518,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Binita Kathayat",
+                "np": "बिनिता कठायत"
+              },
+              "party": {
+                "en": "Rastriya Swatantra Party",
+                "np": "राष्ट्रिय स्वतन्त्र पार्टी"
+              },
+              "votes": 421,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Birsa Bahadur Rawat",
+                "np": "बिर्ष बहादुर रावत"
+              },
+              "party": {
+                "en": "Nepal Majdoor Kisan Party",
+                "np": "नेपाल मजदूर किसान पार्टी"
+              },
+              "votes": 400,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Manrishi Dhital",
+                "np": "मनऋषि धिताल"
+              },
+              "party": {
+                "en": "Pragatishil Loktantrik Party",
+                "np": "प्रगतिशील लोकतान्त्रिक पार्टी"
+              },
+              "votes": 112,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Birkha Bahadur Shahi",
+                "np": ""
+              },
+              "party": {
+                "en": "Nepal Communist Party (Maoist)",
+                "np": ""
+              },
+              "votes": 70,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Ranil Bikram Shahi",
+                "np": "रनील विक्रम शाही"
+              },
+              "party": {
+                "en": "Nepal Janata Party",
+                "np": "नेपाल जनता पार्टी"
+              },
+              "votes": 43,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Bhakt Bahadur Rawal",
+                "np": "भक्त बहादुर रावल"
+              },
+              "party": {
+                "en": "Independent",
+                "np": "स्वतन्त्र"
+              },
+              "votes": 14,
+              "isWinner": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Kalikot",
+        "np": "कालिकोट"
+      },
+      "constituencies": [
+        {
+          "name": {
+            "en": "Kalikot 1",
+            "np": "कालिकोट १"
+          },
+          "electorate": 80733,
+          "status": "Completed",
+          "isCounting": false,
+          "candidates": [
+            {
+              "name": {
+                "en": "Mahendra Bahadur Shahi",
+                "np": "महेन्द्र बहादुर शाही"
+              },
+              "party": {
+                "en": "Nepali Communist Party",
+                "np": "नेपाल कम्युनिस्ट पार्टी"
+              },
+              "votes": 11338,
+              "isWinner": true
+            },
+            {
+              "name": {
+                "en": "Surya Bahadur Shahi",
+                "np": "सुर्य बहादुर शाही"
+              },
+              "party": {
+                "en": "Rastriya Prajatantra Party",
+                "np": "राष्ट्रिय प्रजातन्त्र पार्टी"
+              },
+              "votes": 11338,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Khadg Bahadur Bishwakarma",
+                "np": "नन्द बहादुर शाही"
+              },
+              "party": {
+                "en": "Nepal Communist Party (Maoist)",
+                "np": "नेपाल मजदूर किसान पार्टी"
+              },
+              "votes": 11338,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Shree Nagindra Shahi",
+                "np": "श्री नगीन्द्र शाही"
+              },
+              "party": {
+                "en": "CPN (UML)",
+                "np": "नेकपा (एमाले)"
+              },
+              "votes": 10352,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Harsh Bahadur Bam",
+                "np": "हर्ष बहादुर बम"
+              },
+              "party": {
+                "en": "Nepali Congress",
+                "np": "नेपाली कांग्रेस"
+              },
+              "votes": 7133,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Khadg Bahadur Bishwakarma",
+                "np": "खडग वहादुर विश्वकर्मा"
+              },
+              "party": {
+                "en": "Nepal Communist Party (Maoist)",
+                "np": "नेकपा (माओवादी केन्द्र)"
+              },
+              "votes": 4599,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Prakash Neupane",
+                "np": "प्रकाश न्यौपाने"
+              },
+              "party": {
+                "en": "Rastriya Swatantra Party",
+                "np": "राष्ट्रिय स्वतन्त्र पार्टी"
+              },
+              "votes": 2937,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Nanda Bahadur Shahi",
+                "np": ""
+              },
+              "party": {
+                "en": "Nepal Majdoor Kisan Party",
+                "np": ""
+              },
+              "votes": 597,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Aj Bahadur Giri",
+                "np": "अज बहादुर गिरी"
+              },
+              "party": {
+                "en": "Rastriya Janamorcha",
+                "np": "राष्ट्रिय जनमोर्चा"
+              },
+              "votes": 169,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Asmin Kumar Bista",
+                "np": "अस्मिन कुमार विष्ट"
+              },
+              "party": {
+                "en": "Independent",
+                "np": "स्वतन्त्र"
+              },
+              "votes": 64,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Man Bahadur Tiruwa",
+                "np": "मान बहादुर तिरुवा"
+              },
+              "party": {
+                "en": "Independent",
+                "np": "स्वतन्त्र"
+              },
+              "votes": 6,
+              "isWinner": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Humla",
+        "np": "हुम्ला"
+      },
+      "constituencies": [
+        {
+          "name": {
+            "en": "Humla 1",
+            "np": "हुम्ला १"
+          },
+          "electorate": 32857,
+          "status": "Completed",
+          "isCounting": false,
+          "candidates": [
+            {
+              "name": {
+                "en": "Jaya Pati Rokaya",
+                "np": "जय पती रोकाया"
+              },
+              "party": {
+                "en": "Nepali Congress",
+                "np": "नेपाली कांग्रेस"
+              },
+              "votes": 8797,
+              "isWinner": true
+            },
+            {
+              "name": {
+                "en": "Dipendra Rokaya",
+                "np": "दीपेन्द्र रोकाया"
+              },
+              "party": {
+                "en": "Nepali Communist Party",
+                "np": "नेपाल कम्युनिस्ट पार्टी"
+              },
+              "votes": 7243,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Dal Fadera",
+                "np": "दल फडेरा"
+              },
+              "party": {
+                "en": "CPN (UML)",
+                "np": "नेकपा (एमाले)"
+              },
+              "votes": 4331,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Tashi Lhazom",
+                "np": "टासी ल्हान्जोम"
+              },
+              "party": {
+                "en": "Rastriya Swatantra Party",
+                "np": "राष्ट्रिय स्वतन्त्र पार्टी"
+              },
+              "votes": 1064,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Jatil Karki",
+                "np": "जटिल कार्की"
+              },
+              "party": {
+                "en": "Pragatishil Loktantrik Party",
+                "np": "प्रगतिशील लोकतान्त्रिक पार्टी"
+              },
+              "votes": 248,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Kumbha Budha",
+                "np": "कुम्भ वुढा"
+              },
+              "party": {
+                "en": "Nepal Communist Party (Maoist)",
+                "np": "नेकपा (माओवादी केन्द्र)"
+              },
+              "votes": 127,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Chhakka Budha",
+                "np": "छक्क बुढा"
+              },
+              "party": {
+                "en": "Rastriya Prajatantra Party",
+                "np": "राष्ट्रिय प्रजातन्त्र पार्टी"
+              },
+              "votes": 124,
+              "isWinner": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Jajarkot",
+        "np": "जाजरकोट"
+      },
+      "constituencies": [
+        {
+          "name": {
+            "en": "Jajarkot 1",
+            "np": "जाजरकोट १"
+          },
+          "electorate": 103363,
+          "status": "Completed",
+          "isCounting": false,
+          "candidates": [
+            {
+              "name": {
+                "en": "Khadak Bahadur Budha",
+                "np": "खडक वहादुर वुढा"
+              },
+              "party": {
+                "en": "Nepali Congress",
+                "np": "नेपाली कांग्रेस"
+              },
+              "votes": 20142,
+              "isWinner": true
+            },
+            {
+              "name": {
+                "en": "Shakti Bahadur Basnet",
+                "np": "शक्ति बहादुर वस्नेत"
+              },
+              "party": {
+                "en": "Nepali Communist Party",
+                "np": "नेपाल कम्युनिस्ट पार्टी"
+              },
+              "votes": 17407,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Dambar Bahadur Singh",
+                "np": "डम्बर बहादुर सिंह"
+              },
+              "party": {
+                "en": "CPN (UML)",
+                "np": "नेकपा (एमाले)"
+              },
+              "votes": 16883,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Raghab Karki",
+                "np": "राघब​ कार्की"
+              },
+              "party": {
+                "en": "Rastriya Swatantra Party",
+                "np": "राष्ट्रिय स्वतन्त्र पार्टी"
+              },
+              "votes": 2471,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Krishna Bikram Shah",
+                "np": "कृष्ण  बिक्रम शाह"
+              },
+              "party": {
+                "en": "Rastriya Prajatantra Party",
+                "np": "राष्ट्रिय प्रजातन्त्र पार्टी"
+              },
+              "votes": 359,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Bal Bahadur Malla",
+                "np": "बल बहादुर मल्ल"
+              },
+              "party": {
+                "en": "Nepal Communist Party (Maoist)",
+                "np": "नेकपा (माओवादी केन्द्र)"
+              },
+              "votes": 212,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Karna Bahadur Nepali",
+                "np": "कर्ण बहादुर नेपाली"
+              },
+              "party": {
+                "en": "Ujaylo Nepal Party",
+                "np": "उज्यालो नेपाल पार्टी"
+              },
+              "votes": 67,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Ratna Bahadur Khadka",
+                "np": "रत्न बहादुर खड्का"
+              },
+              "party": {
+                "en": "Rastriya Janamorcha",
+                "np": "राष्ट्रिय जनमोर्चा"
+              },
+              "votes": 55,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Megh Bahadur Oli",
+                "np": "मेघ बहादुर ओली"
+              },
+              "party": {
+                "en": "Pragatishil Loktantrik Party",
+                "np": "प्रगतिशील लोकतान्त्रिक पार्टी"
+              },
+              "votes": 38,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Dhani Ram Jaisi",
+                "np": "धनी राम जैसी"
+              },
+              "party": {
+                "en": "Nepal Majdoor Kisan Party",
+                "np": "नेपाल मजदूर किसान पार्टी"
+              },
+              "votes": 25,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Kaman Budha Magar",
+                "np": "कमान बुढा मगर"
+              },
+              "party": {
+                "en": "Mongol National Organization",
+                "np": "मंगोल राष्ट्रिय संस्था"
+              },
+              "votes": 9,
+              "isWinner": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Dailekh",
+        "np": "दैलेख"
+      },
+      "constituencies": [
+        {
+          "name": {
+            "en": "Dailekh 1",
+            "np": "दैलेख १"
+          },
+          "electorate": 78282,
+          "status": "Completed",
+          "isCounting": false,
+          "candidates": [
+            {
+              "name": {
+                "en": "Basana Thapa",
+                "np": "बासना थापा"
+              },
+              "party": {
+                "en": "Nepali Congress",
+                "np": "नेपाली कांग्रेस"
+              },
+              "votes": 12372,
+              "isWinner": true
+            },
+            {
+              "name": {
+                "en": "Ravindra Raj Sharma",
+                "np": "रविन्द्र राज शर्मा"
+              },
+              "party": {
+                "en": "CPN (UML)",
+                "np": "नेकपा (एमाले)"
+              },
+              "votes": 11796,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Nanda Kishor Basnet",
+                "np": "नन्द किशोर बस्नेत"
+              },
+              "party": {
+                "en": "Rastriya Swatantra Party",
+                "np": "राष्ट्रिय स्वतन्त्र पार्टी"
+              },
+              "votes": 8151,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Ammar Bahadur Thapa",
+                "np": "अम्मर बहादुर थापा"
+              },
+              "party": {
+                "en": "Nepali Communist Party",
+                "np": "नेपाल कम्युनिस्ट पार्टी"
+              },
+              "votes": 4256,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Rana Bahadur Singh",
+                "np": "रण बहादुर सिंह"
+              },
+              "party": {
+                "en": "Rastriya Prajatantra Party",
+                "np": "राष्ट्रिय प्रजातन्त्र पार्टी"
+              },
+              "votes": 598,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Jagat Bahadur Oli",
+                "np": "जगत वहादुर ओली"
+              },
+              "party": {
+                "en": "Nepal Majdoor Kisan Party",
+                "np": "नेपाल मजदूर किसान पार्टी"
+              },
+              "votes": 302,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Ramlal Bishwokarma",
+                "np": "रामलाल बिश्वकर्मा"
+              },
+              "party": {
+                "en": "Nepal Communist Party (Maoist)",
+                "np": "नेकपा (माओवादी केन्द्र)"
+              },
+              "votes": 235,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Nar Bahadur Singh",
+                "np": "नर बहादुर सिंह"
+              },
+              "party": {
+                "en": "Rastriya Janamorcha",
+                "np": "राष्ट्रिय जनमोर्चा"
+              },
+              "votes": 91,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Logh Bahadur Bogati",
+                "np": "लोग बहादुर बोगटी"
+              },
+              "party": {
+                "en": "Independent",
+                "np": "स्वतन्त्र"
+              },
+              "votes": 29,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Menaka Shrestha",
+                "np": "मेनका श्रेष्ठ"
+              },
+              "party": {
+                "en": "Aam Janata Party (Ekal Chunab Chinha)",
+                "np": "आम जनता पार्टी"
+              },
+              "votes": 16,
+              "isWinner": false
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Dailekh 2",
+            "np": "दैलेख २"
+          },
+          "electorate": 80676,
+          "status": "Completed",
+          "isCounting": false,
+          "candidates": [
+            {
+              "name": {
+                "en": "Laxmi Prasad Pokharel",
+                "np": "लक्ष्मी प्रसाद पोखरेल"
+              },
+              "party": {
+                "en": "CPN (UML)",
+                "np": "नेकपा (एमाले)"
+              },
+              "votes": 13889,
+              "isWinner": true
+            },
+            {
+              "name": {
+                "en": "Dikpal Kumar Shahi",
+                "np": "दिक्पाल कुमार शाहि"
+              },
+              "party": {
+                "en": "Nepali Congress",
+                "np": "नेपाली कांग्रेस"
+              },
+              "votes": 9552,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Bakhat Bahadur Shahi",
+                "np": "बखत बहादुर शाही"
+              },
+              "party": {
+                "en": "Rastriya Swatantra Party",
+                "np": "राष्ट्रिय स्वतन्त्र पार्टी"
+              },
+              "votes": 6797,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Bakhat Bahadur Thapa",
+                "np": "वखत बहादुर थापा"
+              },
+              "party": {
+                "en": "Nepal Majdoor Kisan Party",
+                "np": "नेपाल मजदूर किसान पार्टी"
+              },
+              "votes": 6797,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Him Bahadur Shahi",
+                "np": "हिम बहादुर शाही"
+              },
+              "party": {
+                "en": "Independent",
+                "np": "स्वतन्त्र"
+              },
+              "votes": 6797,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Yogendra Bahadur Shahi",
+                "np": "योगेन्द्र वहादुर शाही"
+              },
+              "party": {
+                "en": "Nepali Communist Party",
+                "np": "नेपाल कम्युनिस्ट पार्टी"
+              },
+              "votes": 3851,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Babita Kumari Shahi",
+                "np": "बविता कुमारी शाही"
+              },
+              "party": {
+                "en": "Rastriya Prajatantra Party",
+                "np": "राष्ट्रिय प्रजातन्त्र पार्टी"
+              },
+              "votes": 366,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Kalam Singh",
+                "np": "कलम सिंह"
+              },
+              "party": {
+                "en": "Nepal Communist Party (Maoist)",
+                "np": "नेकपा (माओवादी केन्द्र)"
+              },
+              "votes": 337,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Kamal Bahadur Barai Magar",
+                "np": "कमल बहादुर बरै मगर"
+              },
+              "party": {
+                "en": "Rastriya Janamorcha",
+                "np": "राष्ट्रिय जनमोर्चा"
+              },
+              "votes": 101,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Lal Bahadur Kathayat",
+                "np": "लाल बहादुर कठायत"
+              },
+              "party": {
+                "en": "Independent",
+                "np": "स्वतन्त्र"
+              },
+              "votes": 43,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Tirtha Kumari Bashi Magar B.K.",
+                "np": "तिर्था कुमारी बशीं मगर बि.क."
+              },
+              "party": {
+                "en": "Aam Janata Party (Ekal Chunab Chinha)",
+                "np": "आम जनता पार्टी"
+              },
+              "votes": 33,
+              "isWinner": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Surkhet",
+        "np": "सुर्खेत"
+      },
+      "constituencies": [
+        {
+          "name": {
+            "en": "Surkhet 1",
+            "np": "सुर्खेत १"
+          },
+          "electorate": 120940,
+          "status": "Completed",
+          "isCounting": false,
+          "candidates": [
+            {
+              "name": {
+                "en": "Bishnu Bahadur Khadka",
+                "np": "विष्णु बहादुर खड्का"
+              },
+              "party": {
+                "en": "Nepali Congress",
+                "np": "नेपाली कांग्रेस"
+              },
+              "votes": 26897,
+              "isWinner": true
+            },
+            {
+              "name": {
+                "en": "Dhruva Kumar Shahi",
+                "np": "ध्रुवकुमार शाही"
+              },
+              "party": {
+                "en": "CPN (UML)",
+                "np": "नेकपा (एमाले)"
+              },
+              "votes": 18890,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Tek Bahadur Singh Thakuri",
+                "np": "टेक बहादुर सिंह ठकुरी"
+              },
+              "party": {
+                "en": "Rastriya Swatantra Party",
+                "np": "राष्ट्रिय स्वतन्त्र पार्टी"
+              },
+              "votes": 14729,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Jit Bahadur Rana",
+                "np": "जित बहादुर राना"
+              },
+              "party": {
+                "en": "Nepali Communist Party",
+                "np": "नेपाल कम्युनिस्ट पार्टी"
+              },
+              "votes": 2828,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Bir Bahadur Rana",
+                "np": "विर बहादुर राना"
+              },
+              "party": {
+                "en": "Shram Sanskriti Party",
+                "np": "श्रम संस्कृति पार्टी"
+              },
+              "votes": 2828,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Rabi Hamal Thakuri",
+                "np": "रवि हमाल ठकुरी"
+              },
+              "party": {
+                "en": "Rastriya Prajatantra Party",
+                "np": "राष्ट्रिय प्रजातन्त्र पार्टी"
+              },
+              "votes": 810,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Dhana Singh Sarki",
+                "np": "धनसिं सार्कि"
+              },
+              "party": {
+                "en": "Janata Samajwadi Party, Nepal",
+                "np": "जनता समाजवादी पार्टी"
+              },
+              "votes": 347,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Thammar Bahadur Bista",
+                "np": "ठम्मरबहादुर विष्ट"
+              },
+              "party": {
+                "en": "Ujaylo Nepal Party",
+                "np": "उज्यालो नेपाल पार्टी"
+              },
+              "votes": 231,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Mohan Thapa",
+                "np": "मोहन थापा"
+              },
+              "party": {
+                "en": "Rastriya Janamorcha",
+                "np": "राष्ट्रिय जनमोर्चा"
+              },
+              "votes": 150,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Hiru Shahi",
+                "np": "हिरु शाही"
+              },
+              "party": {
+                "en": "Nepal Communist Party (Maoist)",
+                "np": "नेकपा (माओवादी केन्द्र)"
+              },
+              "votes": 99,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Ramesh Century",
+                "np": "रमेश सेन्चुरी"
+              },
+              "party": {
+                "en": "Aam Janata Party (Ekal Chunab Chinha)",
+                "np": "आम जनता पार्टी"
+              },
+              "votes": 84,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Gaj Bahadur Khapatadi Magar",
+                "np": "गज बहादुर खपतडी मगर"
+              },
+              "party": {
+                "en": "Nepal Majdoor Kisan Party",
+                "np": "नेपाल मजदूर किसान पार्टी"
+              },
+              "votes": 23,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Prakash Budha Magar",
+                "np": "प्रकाश बुढा मगर"
+              },
+              "party": {
+                "en": "Miteri Party Nepal",
+                "np": "मितेरी पार्टी नेपाल"
+              },
+              "votes": 21,
+              "isWinner": false
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Surkhet 2",
+            "np": "सुर्खेत २"
+          },
+          "electorate": 122674,
+          "status": "Completed",
+          "isCounting": false,
+          "candidates": [
+            {
+              "name": {
+                "en": "Ramesh Kumar Sapkota",
+                "np": "रमेश कुमार सापकोटा"
+              },
+              "party": {
+                "en": "Rastriya Swatantra Party",
+                "np": "राष्ट्रिय स्वतन्त्र पार्टी"
+              },
+              "votes": 30842,
+              "isWinner": true
+            },
+            {
+              "name": {
+                "en": "Narayan Kumar Koirala",
+                "np": "नारायण कुमार कोइराला"
+              },
+              "party": {
+                "en": "Nepali Congress",
+                "np": "नेपाली कांग्रेस"
+              },
+              "votes": 16378,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Kulmani Devkota",
+                "np": "कुलमणि देवकोटा"
+              },
+              "party": {
+                "en": "CPN (UML)",
+                "np": "नेकपा (एमाले)"
+              },
+              "votes": 11511,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Jhak Bahadur Malla",
+                "np": "झक बहादुर मल्ल"
+              },
+              "party": {
+                "en": "Nepali Communist Party",
+                "np": "नेपाल कम्युनिस्ट पार्टी"
+              },
+              "votes": 4166,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Rajendra Ramjali",
+                "np": "राजेन्द्र रामजाली"
+              },
+              "party": {
+                "en": "Shram Sanskriti Party",
+                "np": "श्रम संस्कृति पार्टी"
+              },
+              "votes": 1470,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Kabi Ram Puri",
+                "np": "कबि राम पुरी"
+              },
+              "party": {
+                "en": "Rastriya Prajatantra Party",
+                "np": "राष्ट्रिय प्रजातन्त्र पार्टी"
+              },
+              "votes": 1189,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Gambhir Singh Bhul",
+                "np": "गम्भीर सिह भुल"
+              },
+              "party": {
+                "en": "Ujaylo Nepal Party",
+                "np": "उज्यालो नेपाल पार्टी"
+              },
+              "votes": 164,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Tulchee Khadka",
+                "np": "तुल्छी खडका"
+              },
+              "party": {
+                "en": "Nepal Majdoor Kisan Party",
+                "np": "नेपाल मजदूर किसान पार्टी"
+              },
+              "votes": 153,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Dharmaraj Devkota",
+                "np": "धर्मराज देवकोटा"
+              },
+              "party": {
+                "en": "Nepal Communist Party (Maoist)",
+                "np": "नेकपा (माओवादी केन्द्र)"
+              },
+              "votes": 134,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Purna Bahadur Shahi",
+                "np": "पूर्ण बहादुर शाही"
+              },
+              "party": {
+                "en": "Rastriya Janamorcha",
+                "np": "राष्ट्रिय जनमोर्चा"
+              },
+              "votes": 119,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Prem Bahadur Tarami",
+                "np": "प्रेम बहादुर तारामी"
+              },
+              "party": {
+                "en": "Nepal Communist Party (Sainyukta)",
+                "np": "नेपाल कम्युनिष्ट पार्टी (संयुक्त)"
+              },
+              "votes": 58,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Deep Bahadur Nepali",
+                "np": "दिप बहादुर नेपाली"
+              },
+              "party": {
+                "en": "Janata Samajwadi Party, Nepal",
+                "np": "जनता समाजवादी पार्टी"
+              },
+              "votes": 51,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Krishna Khatri",
+                "np": "कृष्ण खत्री"
+              },
+              "party": {
+                "en": "Independent",
+                "np": "स्वतन्त्र"
+              },
+              "votes": 37,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Pawan Thapa Magar",
+                "np": "पवन थापा मगर"
+              },
+              "party": {
+                "en": "Gatishil Loktantrik Party",
+                "np": "गतिशील लोकतान्त्रिक पार्टी"
+              },
+              "votes": 34,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Ramesh Pariyar",
+                "np": "रमेश परियार"
+              },
+              "party": {
+                "en": "Independent",
+                "np": "स्वतन्त्र"
+              },
+              "votes": 21,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Hridayendra Adhikari",
+                "np": "हृदयन्द्र  अधिकारी"
+              },
+              "party": {
+                "en": "Nepal Janasewa Party",
+                "np": "नेपाल जनसेवा पार्टी"
+              },
+              "votes": 7,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Udiram Chunara",
+                "np": "उदीराम चुनारा"
+              },
+              "party": {
+                "en": "Independent",
+                "np": "स्वतन्त्र"
+              },
+              "votes": 5,
+              "isWinner": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Western Rukum",
+        "np": "पश्चिमी रुकुम"
+      },
+      "constituencies": [
+        {
+          "name": {
+            "en": "Western Rukum 1",
+            "np": "पश्चिमी रुकुम १"
+          },
+          "electorate": 104280,
+          "status": "Completed",
+          "isCounting": false,
+          "candidates": [
+            {
+              "name": {
+                "en": "Gopal Sharma",
+                "np": "गोपाल शर्मा"
+              },
+              "party": {
+                "en": "Nepali Communist Party",
+                "np": "नेपाल कम्युनिस्ट पार्टी"
+              },
+              "votes": 21609,
+              "isWinner": true
+            },
+            {
+              "name": {
+                "en": "Gopal Khadka",
+                "np": "गोपाल खडका"
+              },
+              "party": {
+                "en": "Rastriya Prajatantra Party",
+                "np": "राष्ट्रिय प्रजातन्त्र पार्टी"
+              },
+              "votes": 21609,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Raju KC",
+                "np": "राजु के.सी."
+              },
+              "party": {
+                "en": "Nepali Congress",
+                "np": "नेपाली कांग्रेस"
+              },
+              "votes": 16661,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Janardan Sharma",
+                "np": "जनार्दन शर्मा"
+              },
+              "party": {
+                "en": "Pragatishil Loktantrik Party",
+                "np": "प्रगतिशील लोकतान्त्रिक पार्टी"
+              },
+              "votes": 14346,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Man Bahadur Shahi",
+                "np": "मान बहादुर शाही"
+              },
+              "party": {
+                "en": "Rastriya Swatantra Party",
+                "np": "राष्ट्रिय स्वतन्त्र पार्टी"
+              },
+              "votes": 4076,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Nandaram Devkota",
+                "np": "नन्दराम देवकोटा"
+              },
+              "party": {
+                "en": "CPN (UML)",
+                "np": "नेकपा (एमाले)"
+              },
+              "votes": 1869,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Chandra Bahadur Budha",
+                "np": "चन्द्र वहादुर वुढा"
+              },
+              "party": {
+                "en": "Nepal Communist Party (Maoist)",
+                "np": "नेकपा (माओवादी केन्द्र)"
+              },
+              "votes": 366,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Satya Narayan Shrestha",
+                "np": "सत्‍यनारायण श्रेष्ठ"
+              },
+              "party": {
+                "en": "Rastriya Janamorcha",
+                "np": "राष्ट्रिय जनमोर्चा"
+              },
+              "votes": 170,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Narendra KC",
+                "np": "नरेन्द्र के.सी"
+              },
+              "party": {
+                "en": "Ujaylo Nepal Party",
+                "np": "उज्यालो नेपाल पार्टी"
+              },
+              "votes": 84,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Sher Bahadur KC",
+                "np": "शेर बहादुर के.सी."
+              },
+              "party": {
+                "en": "Nepal Communist Party (Sainyukta)",
+                "np": "नेपाल कम्युनिष्ट पार्टी (संयुक्त)"
+              },
+              "votes": 54,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Prema Damai Nepali",
+                "np": "प्रेमा दमाई नेपाली"
+              },
+              "party": {
+                "en": "Aam Janata Party (Ekal Chunab Chinha)",
+                "np": "आम जनता पार्टी"
+              },
+              "votes": 45,
+              "isWinner": false
+            },
+            {
+              "name": {
+                "en": "Dhan Bahadur BK",
+                "np": "धन बहादुर वि.क."
+              },
+              "party": {
+                "en": "Nepal Majdoor Kisan Party",
+                "np": "नेपाल मजदूर किसान पार्टी"
+              },
+              "votes": 15,
+              "isWinner": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

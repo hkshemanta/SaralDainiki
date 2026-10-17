@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Noto+Serif+Devanagari:wght@400;700&display=optional');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light theme — bg #F8FAFC */
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Teal primary #16454a */
+    --primary: 185 54% 19%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 94%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 30% 93%;
+    --muted-foreground: 215 16% 47% / 0.7;
+
+    /* Warm gold accent #be995a */
+    --accent: 38 43% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 222 47% 11%;
+
+    --border: 214 25% 88%;
+    --input: 214 25% 88%;
+    --ring: 185 54% 19%;
+
+    --radius: 0.875rem;
+
+    --surface: 210 40% 96%;
+    --surface-foreground: 222 47% 11%;
+  }
+
+  .dark {
+    /* Dark theme — bg #0F172A */
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 40% 14%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 40% 14%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 185 45% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 222 35% 18%;
+    --secondary-foreground: 210 40% 96%;
+
+    --muted: 222 30% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 38 48% 62%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 38 95% 60%;
+    --warning-foreground: 222 47% 11%;
+
+    --border: 222 30% 20%;
+    --input: 222 30% 20%;
+    --ring: 185 45% 40%;
+
+    --surface: 222 38% 16%;
+    --surface-foreground: 210 40% 98%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+    touch-action: manipulation;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  
+  body {
+    @apply bg-background antialiased;
+    color: hsl(var(--foreground) / 0.7);
+    font-family: 'Lato', system-ui, sans-serif;
+    overscroll-behavior: none;
+    letter-spacing: -0.01em;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  img {
+    image-rendering: -webkit-optimize-contrast;
+  }
+
+  img.qr-image {
+    image-rendering: pixelated;
+  }
+
+  input,
+  textarea,
+  [contenteditable="true"],
+  .allow-select {
+    -webkit-user-select: text;
+    user-select: text;
+    -webkit-touch-callout: default;
+  }
+
+  /* Devanagari glyphs render in Noto Serif Devanagari; Latin stays Lato */
+  @font-face {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 300 900;
+    src: local('Noto Serif Devanagari'),
+         url('https://fonts.gstatic.com/s/notoserifdevanagari/v30/x3dDckLDZbqa7RUs9MFVXNossybsHQI.woff2') format('woff2');
+    unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF;
+  }
+}
+
+@layer utilities {
+  .app-container {
+    @apply max-w-md mx-auto w-full min-h-screen relative;
+  }
+  
+  .touch-target {
+    @apply min-h-[48px] min-w-[48px];
+  }
+  
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 16px);
+  }
+  
+  .safe-area-top {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+
+  /* Global rule: every text-foreground / text-muted-foreground uses 70% alpha. */
+  .text-foreground { color: hsl(var(--foreground) / 0.7); }
+  .text-muted-foreground { color: hsl(var(--foreground) / 0.7); }
+}
+
+/* =====================================================
+   Decorative animations stripped for a clean Flutter feel.
+   Class names are kept (no-op) so existing usages don't break.
+===================================================== */
+
+/* Toast: subtle fade only */
+@keyframes native-toast-enter { from { opacity: 0 } to { opacity: 1 } }
+@keyframes native-toast-exit  { from { opacity: 1 } to { opacity: 0 } }
+.native-toast-in  { animation: native-toast-enter 0.15s ease-out forwards; }
+.native-toast-out { animation: native-toast-exit  0.12s ease-in  forwards; }
+
+/* Page enter: short clean fade */
+@keyframes page-enter { from { opacity: 0 } to { opacity: 1 } }
+.animate-page-enter { animation: page-enter 0.15s ease-out forwards; }
+
+/* All other "animate-*" classes are intentionally no-ops */
+.animate-fade-up,
+.animate-fade-in,
+.animate-scale-in,
+.animate-slide-up,
+.animate-spring-scale,
+.animate-icon-pop {
+  animation: page-enter 0.12s ease-out forwards;
+}
+
+/* Splash: short single fade (no scale) */
+@keyframes splash-in { from { opacity: 0 } to { opacity: 1 } }
+.animate-splash-in { animation: splash-in 0.2s ease-out forwards; }
+
+/* Removed: pulse-soft, glow-pulse, premium-glow, scanner-line decorations.
+   Kept as no-ops to avoid runtime errors. */
+.animate-pulse-soft,
+.premium-glow {
+  animation: none !important;
+}
+
+/* Stagger: removed delays — render immediately */
+.stagger-children > * { animation: none; opacity: 1; }
+
+/* Card shadow — flatter, Material-style */
+.shadow-card {
+  box-shadow:
+    0 1px 2px hsl(var(--foreground) / 0.04),
+    0 2px 8px -2px hsl(var(--foreground) / 0.06);
+}
+.dark .shadow-card {
+  box-shadow:
+    0 1px 2px hsl(0 0% 0% / 0.4),
+    0 4px 16px -6px hsl(0 0% 0% / 0.5);
+}
+
+/* Touch feedback */
+.touch-feedback { @apply transition-transform duration-100; }
+.touch-feedback:active { transform: scale(0.97); }
+
+.card-press { @apply transition-transform duration-100; }
+.card-press:active { transform: scale(0.98); }
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.25);
+  border-radius: 2px;
+}
+
+/* Toast slide helper kept for legacy markup */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateX(-50%) translateY(8px); }
+  to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+

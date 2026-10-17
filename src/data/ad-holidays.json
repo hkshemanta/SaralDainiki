@@ -1,0 +1,56 @@
+{
+  "1": {
+
+  },
+
+  
+  "2": {
+
+  },
+
+
+  "3": {
+    "8": { "title": "International Women's Day", "description": "Celebrating women worldwide" },
+    "21": { "title": "World Poetry Day", "description": "UNESCO observance" },
+    "22": { "title": "World Water Day", "description": "UN observance" }
+  },
+  "4": {
+    "7": { "title": "World Health Day", "description": "WHO observance" },
+    "22": { "title": "Earth Day", "description": "Annual environmental protection event" }
+  },
+  "5": {
+    "1": { "title": "International Workers' Day", "description": "Labour Day worldwide" }
+  },
+  "6": {
+    "5": { "title": "World Environment Day", "description": "UN Environment Day" },
+    "21": { "title": "International Yoga Day", "description": "UN-declared celebration of Yoga" }
+  },
+  "7": {
+    "11": { "title": "World Population Day", "description": "UN observance" },
+    "28": { "title": "World Hepatitis Day", "description": "WHO awareness day" }
+  },
+  "8": {
+    "12": { "title": "International Youth Day", "description": "UN observance" },
+    "19": { "title": "World Humanitarian Day", "description": "UN observance" }
+  },
+  "9": {
+    "21": { "title": "International Day of Peace", "description": "UN observance" },
+    "27": { "title": "World Tourism Day", "description": "UNWTO observance" }
+  },
+  "10": {
+    "2": { "title": "Gandhi Jayanti", "description": "International Day of Non-Violence" },
+    "16": { "title": "World Food Day", "description": "UN observance" },
+    "24": { "title": "United Nations Day", "description": "UN founding anniversary" },
+    "31": { "title": "Halloween", "description": "Celebrated in many countries worldwide" }
+  },
+  "11": {
+    "14": { "title": "World Diabetes Day", "description": "IDF observance" },
+    "16": { "title": "International Day of Tolerance", "description": "UN observance" }
+  },
+  "12": {
+    "1": { "title": "World AIDS Day", "description": "WHO awareness day" },
+    "10": { "title": "Human Rights Day", "description": "UN observance" },
+    "25": { "title": "Christmas Day", "description": "Celebrating the birth of Jesus Christ" },
+    "31": { "title": "New Year's Eve", "description": "Last day of the Gregorian calendar year" }
+  }
+}

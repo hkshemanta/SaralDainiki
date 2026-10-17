@@ -1,0 +1,97 @@
+{
+  "2082": {
+    "Baisakh": {
+
+    },
+
+
+    "Jestha": {
+
+    },
+
+
+    "Ashadh": {
+
+    },
+
+
+    "Shrawan": {
+
+    },
+
+
+    "Bhadra": {
+
+    },
+
+
+    "Ashwin": {
+
+    },
+
+
+    "Kartik": {
+
+    },
+
+
+    "Mangsir": {
+
+    },
+
+
+    "Poush": {
+ 
+    },
+
+
+    "Magh": {
+
+    },
+
+
+    "Falgun": {
+      "3": [
+        { "title": "महा शिवरात्रि", "description": "Maha Shivaratri", "holiday": true },
+        { "title": "नेपाली सेना दिवस", "description": "Nepal Army Day", "holiday": false }
+      ],
+      "6": [
+        { "title": "ग्याल्पो ल्होसार", "description": "Gyalpo Lhosar", "holiday": true }
+      ],
+      "7": [
+        { "title": "प्रजातन्त्र दिवस", "description": "Democracy Day", "holiday": true },
+        { "title": "रमदान सुरु", "description": "Ramadan Starts", "holiday": false }
+      ],
+      "8": [
+        { "title": "सामाजिक न्याय दिवस", "description": "Social Justice Day", "holiday": false }
+      ],
+      "9": [
+        { "title": "अन्तर्राष्ट्रिय मातृभाषा दिवस", "description": "International Mother Tounge Day", "holiday": false }
+      ],
+      "18": [
+        { "title": "फागु पूर्णिमा / होली (पहाडी जिल्ला)", "description": "Fagu Purnima / Holi (Hilly Region)", "holiday": true }
+      ],
+      "19": [
+        { "title": "फागु पूर्णिमा / होली (तराइ जिल्ला)", "description": "Fagu Purnima / Holi (Terai Region)", "holiday": true }
+      ],
+      "21": [
+        { "title": "प्रतिनिधिसभा निर्वाचन", "description": "House of Representatives Election", "holiday": true }
+      ],
+      "24": [
+        { "title": "नारी दिवस", "description": "Womens Day", "holiday": true }
+      ]
+    },
+    "Chaitra": {
+      "1": [
+        { "title": "चैत्र नवरात्र", "description": "Chaitra Navratri begins", "holiday": false }
+      ],
+            "4": [
+        { "title": "घोडेजात्रा", "description": "Ghode Jatra", "holiday": true }
+      ],
+      "13": [
+        { "title": "राम नवमी", "description": "Ram Nawami", "holiday": true }
+      ]
+
+    }
+  }
+}

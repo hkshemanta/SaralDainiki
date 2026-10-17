@@ -1,0 +1,267 @@
+{
+  "lastUpdated": "2026-03-10 12:55 PM NPT",
+  "countingStatus": "Completed",
+  "topPopularConstituencies": [
+    {
+      "name": {
+        "en": "Jhapa-5",
+        "np": "झापा-५"
+      },
+      "province": {
+        "en": "Koshi",
+        "np": "कोशी"
+      },
+      "totalVoters": 125000,
+      "majorCandidates": [
+        {
+          "name": "KP Sharma Oli",
+          "party": "CPN-UML"
+        },
+        {
+          "name": "Balen Shah",
+          "party": "Independent"
+        }
+      ],
+      "highProfile": true
+    },
+    {
+      "name": {
+        "en": "Kathmandu-1",
+        "np": "काठमाडौं-१"
+      },
+      "province": {
+        "en": "Bagmati",
+        "np": "बागमती"
+      },
+      "totalVoters": 98000,
+      "majorCandidates": [
+        {
+          "name": "Gagan Thapa",
+          "party": "Nepali Congress"
+        },
+        {
+          "name": "Rabi Lamichhane",
+          "party": "RSP"
+        }
+      ],
+      "highProfile": true
+    },
+    {
+      "name": {
+        "en": "Chitwan-2",
+        "np": "चितवन-२"
+      },
+      "province": {
+        "en": "Bagmati",
+        "np": "बागमती"
+      },
+      "totalVoters": 110000,
+      "majorCandidates": [
+        {
+          "name": "Pushpa Kamal Dahal",
+          "party": "CPN (Maoist Centre)"
+        },
+        {
+          "name": "Ram Chandra Poudel",
+          "party": "Nepali Congress"
+        }
+      ],
+      "highProfile": true
+    },
+    {
+      "name": {
+        "en": "Rupandehi-3",
+        "np": "रुपन्देही-३"
+      },
+      "province": {
+        "en": "Lumbini",
+        "np": "लुम्बिनी"
+      },
+      "totalVoters": 105000,
+      "majorCandidates": [
+        {
+          "name": "Shankar Pokharel",
+          "party": "CPN-UML"
+        },
+        {
+          "name": "Krishna Bahadur Mahara",
+          "party": "CPN (Maoist Centre)"
+        }
+      ],
+      "highProfile": false
+    },
+    {
+      "name": {
+        "en": "Morang-1",
+        "np": "मोरङ-१"
+      },
+      "province": {
+        "en": "Koshi",
+        "np": "कोशी"
+      },
+      "totalVoters": 130000,
+      "majorCandidates": [
+        {
+          "name": "Sher Bahadur Deuba",
+          "party": "Nepali Congress"
+        },
+        {
+          "name": "Bamdev Gautam",
+          "party": "CPN-UML"
+        }
+      ],
+      "highProfile": true
+    },
+    {
+      "name": {
+        "en": "Kaski-2",
+        "np": "कास्की-२"
+      },
+      "province": {
+        "en": "Gandaki",
+        "np": "गण्डकी"
+      },
+      "totalVoters": 88000,
+      "majorCandidates": [
+        {
+          "name": "Rabindra Adhikari",
+          "party": "CPN-UML"
+        },
+        {
+          "name": "Khim Lal Devkota",
+          "party": "CPN (Maoist Centre)"
+        }
+      ],
+      "highProfile": false
+    },
+    {
+      "name": {
+        "en": "Surkhet-1",
+        "np": "सुर्खेत-१"
+      },
+      "province": {
+        "en": "Karnali",
+        "np": "कर्णाली"
+      },
+      "totalVoters": 75000,
+      "majorCandidates": [
+        {
+          "name": "Narayan Kaji Shrestha",
+          "party": "CPN (Maoist Centre)"
+        },
+        {
+          "name": "Dilendra Prasad Badu",
+          "party": "Nepali Congress"
+        }
+      ],
+      "highProfile": false
+    }
+  ],
+  "topHotCompetitions": [
+    {
+      "constituency": {
+        "en": "Jhapa-5",
+        "np": "झापा-५"
+      },
+      "candidate1": {
+        "name": "KP Sharma Oli",
+        "party": "CPN-UML"
+      },
+      "candidate2": {
+        "name": "Balen Shah",
+        "party": "Independent"
+      },
+      "highlight": true
+    },
+    {
+      "constituency": {
+        "en": "Kathmandu-1",
+        "np": "काठमाडौं-१"
+      },
+      "candidate1": {
+        "name": "Gagan Thapa",
+        "party": "Nepali Congress"
+      },
+      "candidate2": {
+        "name": "Rabi Lamichhane",
+        "party": "RSP"
+      },
+      "highlight": true
+    },
+    {
+      "constituency": {
+        "en": "Chitwan-2",
+        "np": "चितवन-२"
+      },
+      "candidate1": {
+        "name": "Pushpa Kamal Dahal",
+        "party": "CPN (Maoist Centre)"
+      },
+      "candidate2": {
+        "name": "Ram Chandra Poudel",
+        "party": "Nepali Congress"
+      },
+      "highlight": true
+    },
+    {
+      "constituency": {
+        "en": "Rupandehi-3",
+        "np": "रुपन्देही-३"
+      },
+      "candidate1": {
+        "name": "Shankar Pokharel",
+        "party": "CPN-UML"
+      },
+      "candidate2": {
+        "name": "Krishna Bahadur Mahara",
+        "party": "CPN (Maoist Centre)"
+      },
+      "highlight": false
+    },
+    {
+      "constituency": {
+        "en": "Morang-1",
+        "np": "मोरङ-१"
+      },
+      "candidate1": {
+        "name": "Sher Bahadur Deuba",
+        "party": "Nepali Congress"
+      },
+      "candidate2": {
+        "name": "Bamdev Gautam",
+        "party": "CPN-UML"
+      },
+      "highlight": true
+    },
+    {
+      "constituency": {
+        "en": "Kaski-2",
+        "np": "कास्की-२"
+      },
+      "candidate1": {
+        "name": "Rabindra Adhikari",
+        "party": "CPN-UML"
+      },
+      "candidate2": {
+        "name": "Khim Lal Devkota",
+        "party": "CPN (Maoist Centre)"
+      },
+      "highlight": false
+    },
+    {
+      "constituency": {
+        "en": "Surkhet-1",
+        "np": "सुर्खेत-१"
+      },
+      "candidate1": {
+        "name": "Narayan Kaji Shrestha",
+        "party": "CPN (Maoist Centre)"
+      },
+      "candidate2": {
+        "name": "Dilendra Prasad Badu",
+        "party": "Nepali Congress"
+      },
+      "highlight": false
+    }
+  ]
+}
